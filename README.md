@@ -3,7 +3,7 @@
 ## Project Overview & Objective
 Automate selected regression test scenarios using Selenium.
 
-### ⚙️ Используемый стек:
+### ⚙️ Tech stack:
 | Python | PyCharm | Git | Selenium | Allure Report | Gitlab CI |
 |--------|---------|-----|----------|---------------|-----------|
 | <img height="50" src="media/python.png" width="50"/>  | <img height="50" src="media/pycharm.png" width="50"/>  |<img height="60" src="media/git.png" width="60"/>|<img height="55" src="media/selenium.png" width="55"/> | <img height="70" src="media/allurereport.png" width="70"/> | <img height="60" src="media/gitlab.png" width="60"/>
